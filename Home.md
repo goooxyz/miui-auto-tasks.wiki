@@ -131,17 +131,17 @@ PyYAML
 3. 在青龙面板的`订阅管理`中点击`新建订阅`，将下方命令参数复制到新建订阅窗口的`名称`中后手动设置定时规则，指定类型为`interval` `每 1 天`后点击确定，然后运行订阅并禁用订阅的自动运行
 
 ```
-ql repo https://github.com/0-8-4/miui-auto-tasks.git miuitask utils|init utils|config master py|yaml
+ql repo https://github.com/goooxyz/miui-auto-tasks.git miuitask utils|init utils|config master py|yaml
 ```
 
-4. 在青龙面板的`脚本管理`中点击`0-8-4_miui-auto-tasks_master`文件夹，选中`config.yaml`文件，参照本Wiki的配置文件释义进行编辑并保存
+4. 在青龙面板的`脚本管理`中点击`goooxyz_miui-auto-tasks_master`文件夹，选中`config.yaml`文件，参照本Wiki的配置文件释义进行编辑并保存
 
 5. 在青龙面板的`定时任务`中运行名称为`miuitasks.py`的任务，查看日志检查确定成功运行即可
 
 ### 腾讯云函数
 云函数（Serverless Cloud Function，SCF）是腾讯提供的 Function-as-a-Service 服务。  
 
-1. 下载最新 [SCF Release](https://github.com/0-8-4/miui-auto-tasks/releases/latest/download/miui-auto-tasks-scf.zip)
+1. 下载最新 [SCF Release](https://github.com/goooxyz/miui-auto-tasks/releases/latest/download/miui-auto-tasks-scf.zip)
 2. 解压并修改其中的 `config.yaml` 配置文件，并重新压缩为 .zip 格式
 3. 注册并开通 腾讯云 SCF 服务
 4. 新建自定义云函数  
