@@ -122,6 +122,7 @@ o1si/miui-auto-tasks:latest
 
 2. 在青龙面板的 `依赖管理` 中，依次使用下方名称新建三个类型为`Python3`的依赖  
 ```
+onepush
 requests
 python-dotenv
 PyYAML
